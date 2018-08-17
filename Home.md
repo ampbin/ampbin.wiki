@@ -1,0 +1,15 @@
+Welcome to the [ampbin][1] wiki!
+
+## Goal
+
+To create a website that the AMP community can use to share AMP HTML.
+
+## Roadmap
+
+1. ~Design a simple layout~
+2. ~Develop the site using Firebase~
+3. ~Add new, save, copy, and share buttons~
+4. Optimize load times of bins
+5. Discover new ideas and update roadmap
+
+[1]: https://ampb.in
