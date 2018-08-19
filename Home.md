@@ -17,5 +17,6 @@ To create a website that the AMP community can use to share AMP HTML.
 * Optimize load times of bins
 * Discover new ideas and update roadmap
 * User authentication
+* Write AMP HTML to Cloud Storage for sharing
 
 [1]: https://ampb.in
