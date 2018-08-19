@@ -12,18 +12,20 @@ To create a website that the AMP community can use to share AMP HTML.
 2. ~Develop the site using Firebase~
 3. ~Add new, save, copy, and share buttons~
 4. ~Write AMP HTML to Cloud Storage for sharing~
+5. Add [toastr][2]
 
 ### Todo
 
 * Optimize load times of bins
 * Discover new ideas and update roadmap
 * User authentication
-* Add [toastr][2]
 
-## Notes
+## Examples
 
-View an [example static page][3].
+* [Example static page][3].
+* [AMP Start layout][4]
 
 [1]: https://ampb.in
 [2]: https://codeseven.github.io/toastr/
 [3]: https://static.ampb.in/nE6PXl1FUS5DOoCPDLhA.html
+[4]: https://static.ampb.in/2eOBc10ADlrelKRsOeiM.html
