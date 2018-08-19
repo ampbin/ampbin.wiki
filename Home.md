@@ -12,7 +12,7 @@ To create a website that the AMP community can use to share AMP HTML.
 2. ~Develop the site using Firebase~
 3. ~Add new, save, copy, and share buttons~
 4. ~Write AMP HTML to Cloud Storage for sharing~
-5. Add [toastr][2]
+5. ~Add [toastr][2]~
 
 ### Todo
 
