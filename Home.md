@@ -18,5 +18,7 @@ To create a website that the AMP community can use to share AMP HTML.
 * Discover new ideas and update roadmap
 * User authentication
 * Write AMP HTML to Cloud Storage for sharing
+* Add [toastr][2]
 
 [1]: https://ampb.in
+[2]: https://codeseven.github.io/toastr/
