@@ -6,6 +6,12 @@ To create a website that the AMP community can use to share AMP HTML.
 
 ## Roadmap
 
+### Todo
+
+* Optimize load times of bins
+* Discover new ideas and update roadmap
+* User authentication
+
 ### Completed
 
 1. ~Design a simple layout~
@@ -14,15 +20,9 @@ To create a website that the AMP community can use to share AMP HTML.
 4. ~Write AMP HTML to Cloud Storage for sharing~
 5. ~Add [toastr][2]~
 
-### Todo
-
-* Optimize load times of bins
-* Discover new ideas and update roadmap
-* User authentication
-
 ## Examples
 
-* [Example static page][3].
+* [Example static page][3]
 * [AMP Start layout][4]
 
 [1]: https://ampb.in
