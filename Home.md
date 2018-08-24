@@ -10,7 +10,6 @@ To create a website that the AMP community can use to share AMP HTML.
 
 * Optimize load times of bins
 * Discover new ideas and update roadmap
-* User authentication
 
 ### Completed
 
@@ -19,6 +18,7 @@ To create a website that the AMP community can use to share AMP HTML.
 3. ~Add new, save, copy, and share buttons~
 4. ~Write AMP HTML to Cloud Storage for sharing~
 5. ~Add [toastr][2]~
+6. ~User authentication~
 
 ## Examples
 
