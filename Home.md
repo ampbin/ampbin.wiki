@@ -4,6 +4,8 @@ Welcome to the [ampbin][1] wiki!
 
 To create a website that the AMP community can use to share AMP HTML.
 
+I've currently diverted my attention to, for lack of a better word, the [AMPBin TypeScript repository](https://github.com/ampbin/typescript). Hopefully, we can build a distributable package for others to build their own AMPBin websites.
+
 ## Roadmap
 
 ### Todo
